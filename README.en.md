@@ -70,7 +70,7 @@
 - [**`Bitefiz`**](https://www.bitefiz.com/) : Bitefiz is a food and resturant discovery platform ***(Last Update: 2026.11.09)***
 - [**`NearU`**](https://nearu.site/) : Your One Stop Solution To Explore Everything Near You  ***(Last Update: 2026.11.09)***
 - [**`DiscountNearby`**](https://discountnearby.com/) : Checked discounts near you, plus free business tools for small shops (cash memo, baki khata, stock, POS, VAT), in Bangla and English. ***(Last Update: 2026.11.22)***
-- [**`Kisti`**](kisti.io/) : Kisti is a Bow Now Pay Later Platform where you buy now pay in 4 split  ***(Last Updated: 2026.11.26)***
+- [**`Kisti`**](https://kisti.io/) : Kisti is a Bow Now Pay Later Platform where you buy now pay in 4 split  ***(Last Updated: 2026.11.26)***
 
 <!---   
 [**`EN-NAME`**](WEBSITE-URL) : EN-DESCRIPTION। ***(Last Update: EN-YYYY.MM.DD)***
